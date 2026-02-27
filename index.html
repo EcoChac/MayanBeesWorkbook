@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Workbook — Roots & Wings: Native Bees, Maya Heritage & Reforestation</title>
+<style>
+  @page { size: letter; margin: 2cm 2.5cm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 11pt; line-height: 1.7; color: #2d2d2d; background: #fff; max-width: 850px; margin: 0 auto; padding: 0 20px; }
+
+  /* ===== COVER ===== */
+  .cover { page-break-after: always; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(135deg, #2d5016 0%, #4a7c23 40%, #d4a017 100%); color: #fff; padding: 3cm; margin: 0 -20px; }
+  .cover-icon { font-size: 80pt; margin-bottom: 20px; filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3)); }
+  .cover h1 { font-size: 30pt; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 10px; text-shadow: 0 2px 4px rgba(0,0,0,0.3); }
+  .cover .subtitle { font-size: 14pt; font-weight: 300; margin-bottom: 30px; opacity: 0.95; }
+  .cover .meta { font-size: 10pt; opacity: 0.85; border-top: 1px solid rgba(255,255,255,0.4); padding-top: 20px; margin-top: 20px; max-width: 500px; }
+  .cover .meta p { margin: 4px 0; }
+
+  /* ===== STUDENT NAME BOX ===== */
+  .name-box { border: 2px solid #d4a017; border-radius: 10px; padding: 20px 30px; margin: 30px auto; max-width: 500px; text-align: center; background: #fffdf5; page-break-after: always; }
+  .name-box label { font-size: 11pt; color: #6b4f1d; font-weight: 600; display: block; margin-bottom: 8px; }
+  .name-box .line { border-bottom: 2px solid #2d5016; width: 100%; display: block; height: 30px; margin: 8px 0; }
+
+  /* ===== HEADINGS ===== */
+  h1 { font-size: 20pt; color: #2d5016; margin: 35px 0 15px; border-bottom: 3px solid #d4a017; padding-bottom: 8px; }
+  h2 { font-size: 15pt; color: #4a7c23; margin: 25px 0 10px; }
+  h3 { font-size: 12pt; color: #6b4f1d; margin: 18px 0 8px; }
+  h4 { font-size: 11pt; color: #2d5016; margin: 14px 0 6px; font-style: italic; }
+  p { margin: 8px 0; text-align: justify; }
+
+  /* ===== BOXES ===== */
+  .section-box { background: #f9f7f0; border-left: 4px solid #d4a017; padding: 15px 18px; margin: 15px 0; border-radius: 0 6px 6px 0; }
+  .section-box.green { background: #f0f7e8; border-left-color: #4a7c23; }
+  .section-box.earth { background: #faf5eb; border-left-color: #8b6914; }
+
+  /* ===== FILL-IN-THE-BLANK ===== */
+  .blank { display: inline-block; min-width: 140px; border-bottom: 2px dashed #d4a017; background: #fffef5; padding: 1px 6px; margin: 0 3px; font-weight: 600; color: #d4a017; text-align: center; font-size: 10pt; vertical-align: baseline; }
+  .blank-long { min-width: 220px; }
+  .blank-short { min-width: 90px; }
+  .blank-label { font-size: 8pt; color: #999; display: block; text-align: center; margin-top: -2px; }
+
+  /* ===== WRITE-IN AREAS ===== */
+  .write-area { border: 1.5px solid #ccc; border-radius: 6px; min-height: 80px; margin: 12px 0; padding: 10px 14px; background: #fefefe; position: relative; }
+  .write-area.large { min-height: 140px; }
+  .write-area.small { min-height: 50px; }
+  .write-area::before { content: attr(data-label); position: absolute; top: -10px; left: 12px; background: #fff; padding: 0 6px; font-size: 8.5pt; color: #999; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; }
+  .write-lines { border: none; background: repeating-linear-gradient(transparent, transparent 27px, #e8e8e8 27px, #e8e8e8 28px); min-height: 84px; margin: 12px 0; padding: 5px 10px; }
+  .write-lines.large { min-height: 168px; }
+
+  /* ===== EXERCISES & ACTIVITIES ===== */
+  .exercise { border: 2px solid #4a7c23; border-radius: 8px; padding: 18px; margin: 20px 0; background: #f8fbf4; page-break-inside: avoid; }
+  .exercise-header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-size: 12pt; font-weight: 700; color: #2d5016; }
+  .exercise-header .icon { font-size: 18pt; }
+  .exercise-type { display: inline-block; font-size: 8pt; background: #4a7c23; color: #fff; padding: 2px 8px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.5px; margin-left: auto; }
+
+  .reflection { border: 2px solid #d4a017; border-radius: 8px; padding: 18px; margin: 20px 0; background: #fffdf5; page-break-inside: avoid; }
+  .reflection-header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-size: 12pt; font-weight: 700; color: #6b4f1d; }
+  .reflection-header .icon { font-size: 18pt; }
+
+  /* ===== QUOTES ===== */
+  blockquote { border-left: 3px solid #d4a017; margin: 14px 0; padding: 10px 16px; background: #fffef8; font-style: italic; color: #555; page-break-inside: avoid; }
+  blockquote cite { display: block; text-align: right; font-size: 9pt; color: #999; margin-top: 6px; font-style: normal; }
+
+  /* ===== TABLES ===== */
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 10pt; }
+  th { background: #4a7c23; color: #fff; padding: 8px 10px; text-align: left; font-weight: 600; }
+  td { padding: 7px 10px; border-bottom: 1px solid #ddd; }
+  tr:nth-child(even) td { background: #f7f7f3; }
+
+  /* ===== LISTS ===== */
+  ul, ol { margin: 8px 0 8px 24px; }
+  li { margin: 4px 0; }
+
+  /* ===== KEY CONCEPT ===== */
+  .key-concept { background: #e8f5e0; border-radius: 6px; padding: 14px 18px; margin: 15px 0; page-break-inside: avoid; border: 1px solid #c5e1b5; }
+  .key-concept::before { content: "Key Concept"; font-weight: 700; color: #2d5016; display: block; margin-bottom: 4px; font-size: 9pt; text-transform: uppercase; letter-spacing: 0.5px; }
+
+  .did-you-know { background: #fff8dc; border-radius: 6px; padding: 14px 18px; margin: 15px 0; page-break-inside: avoid; border: 1px solid #e8d98a; }
+  .did-you-know::before { content: "Did You Know?"; font-weight: 700; color: #6b4f1d; display: block; margin-bottom: 4px; font-size: 9pt; text-transform: uppercase; letter-spacing: 0.5px; }
+
+  /* ===== VOCABULARY TRACKER ===== */
+  .vocab-entry { display: flex; gap: 12px; align-items: baseline; margin: 8px 0; padding: 6px 0; border-bottom: 1px dotted #ddd; }
+  .vocab-num { font-weight: 700; color: #4a7c23; min-width: 24px; }
+  .vocab-term { min-width: 160px; border-bottom: 2px dashed #d4a017; font-weight: 600; padding: 2px 4px; }
+  .vocab-def { flex: 1; border-bottom: 1px solid #ddd; padding: 2px 4px; min-height: 20px; }
+
+  /* ===== PAGE BREAKS ===== */
+  .page-break { page-break-before: always; }
+
+  /* ===== TOC ===== */
+  .toc { margin: 20px 0; }
+  .toc-item { color: #2d5016; display: block; padding: 6px 0; border-bottom: 1px dotted #ccc; font-size: 11pt; }
+  .toc-item span { color: #999; font-size: 9pt; }
+
+  /* ===== FOOTER ===== */
+  .footer { margin-top: 40px; padding-top: 15px; border-top: 2px solid #d4a017; font-size: 8.5pt; color: #999; text-align: center; }
+
+  /* ===== REFERENCES ===== */
+  .ref { font-size: 9pt; color: #666; margin: 3px 0; text-indent: -20px; padding-left: 20px; }
+
+  /* ===== MATCHING EXERCISE ===== */
+  .match-table td { vertical-align: top; padding: 10px; }
+  .match-table .match-blank { border-bottom: 2px dashed #d4a017; display: inline-block; min-width: 30px; text-align: center; margin-right: 8px; }
+
+  /* ===== DIAGRAM LABEL ===== */
+  .diagram-box { border: 2px solid #ccc; border-radius: 8px; padding: 20px; margin: 15px 0; background: #fafafa; text-align: center; min-height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .diagram-box p { font-size: 10pt; color: #999; font-style: italic; }
+
+  /* ===== CHECKBOX LIST ===== */
+  .check-list { list-style: none; margin-left: 0; padding-left: 5px; }
+  .check-list li { margin: 6px 0; }
+  .check-list li::before { content: "\2610  "; font-size: 13pt; color: #4a7c23; }
+
+  @media print {
+    .cover { height: auto; min-height: 100vh; }
+    body { font-size: 10.5pt; }
+    .write-area, .write-lines { border-color: #ccc; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== COVER ===== -->
+<div class="cover">
+  <div class="cover-icon">&#x1F41D;</div>
+  <h1>Roots &amp; Wings</h1>
+  <div class="subtitle">Native Stingless Bees, Maya Heritage,<br>Soil Conservation &amp; Reforestation</div>
+  <div style="font-size:14pt; font-weight:600; margin:10px 0; letter-spacing:1px;">STUDENT WORKBOOK</div>
+  <div class="meta">
+    <p><strong>Pre-Reforestation Workshop</strong></p>
+    <p>San Juan La Laguna, Solol&aacute;, Guatemala</p>
+    <p style="margin-top:12px;">Elaborated by <strong>Christian Chac&oacute;n</strong></p>
+    <p>for <strong>Abejas Mayas</strong></p>
+    <p style="margin-top:12px; font-size:9pt;">Ecological &amp; Permaculture Approach<br>Based on research from ECOSUR, USAC, and Maya communities</p>
+  </div>
+</div>
+
+<!-- ===== STUDENT INFO ===== -->
+<div class="name-box">
+  <label>Student Name</label>
+  <span class="line"></span>
+  <label>Date</label>
+  <span class="line"></span>
+  <label>Group / Team</label>
+  <span class="line"></span>
+</div>
+
+<!-- ===== TOC ===== -->
+<h1>Contents</h1>
+<div class="toc">
+  <div class="toc-item">Chapter 1 &mdash; Welcome: Where We Are &amp; How We Approach This Work</div>
+  <div class="toc-item">Chapter 2 &mdash; The Living Web: Native Stingless Bees of Mesoamerica</div>
+  <div class="toc-item">Chapter 3 &mdash; Sacred Keepers: Maya Culture &amp; Meliponiculture</div>
+  <div class="toc-item">Chapter 4 &mdash; Soil is Life: Conservation &amp; Permaculture Principles</div>
+  <div class="toc-item">Chapter 5 &mdash; Reforestation for Pollinators: Why &amp; How</div>
+  <div class="toc-item">Chapter 6 &mdash; Reflection &amp; Field Notes</div>
+  <div class="toc-item">Vocabulary Tracker &mdash; Maya &amp; Ecological Terms</div>
+  <div class="toc-item">References &amp; Further Reading</div>
+</div>
+
+<p style="margin-top:20px; font-size:10pt; color:#666;"><strong>How to use this workbook:</strong> Throughout these pages you will find blank spaces marked with dashed lines. These are terms in Maya language, ecological vocabulary, or key concepts that you will learn during the workshop. Listen carefully, ask questions, and fill them in as we go. At the end, you will have a personalized reference to carry with you into the field.</p>
+
+<div class="page-break"></div>
+
+<!-- ================================================================ -->
+<!-- CHAPTER 1 -->
+<!-- ================================================================ -->
+<h1>Chapter 1 &mdash; Welcome: Where We Are &amp; How We Approach This Work</h1>
+
+<div class="section-box earth">
+<h3>Land Acknowledgment</h3>
+<p>We are gathered on the ancestral lands of the <span class="blank">                    </span> Maya people, on the shores of Lake Atitl&aacute;n &mdash; one of the most biodiverse highland ecosystems in Mesoamerica. For thousands of years, the Maya have been stewards of this land, its forests, waters, and the tiny creatures we will learn about today: the native stingless bees.</p>
+<p>We approach this work with humility, gratitude, and a commitment to <em>listen before we act</em>.</p>
+</div>
+
+<h3>Your Role as a Volunteer</h3>
+<p>You are Canadian university students engaged in voluntourism. Many of you are encountering Mesoamerican ecology, indigenous knowledge systems, and tropical agroecology for the first time. The most important thing to understand is that you are here as <strong>guests learning alongside the community</strong> &mdash; not as outsiders arriving to "fix" things. The knowledge shared in this workbook has been cultivated over more than 2,000 years by Maya peoples.</p>
+
+<p>Cultural humility means recognizing that the Maya communities of Lake Atitl&aacute;n hold deep expertise about their own land, bees, and forests. Your job is to learn, contribute respectfully, and carry these lessons home.</p>
+
+<div class="reflection">
+  <div class="reflection-header"><span class="icon">&#x1F4AD;</span> Opening Reflection</div>
+  <p><em>Before we begin, take a moment to reflect on these questions:</em></p>
+  <p style="margin-top:10px;"><strong>1.</strong> What do you already know about bees?</p>
+  <div class="write-area small" data-label="Your answer"></div>
+  <p><strong>2.</strong> What do you already know about Maya culture?</p>
+  <div class="write-area small" data-label="Your answer"></div>
+  <p><strong>3.</strong> What do you already know about soil?</p>
+  <div class="write-area small" data-label="Your answer"></div>
+  <p><strong>4.</strong> A plant or animal from home that you have a special connection to:</p>
+  <p><em>"I feel connected to <span class="blank blank-long">                    </span> because <span class="blank blank-long">                    </span>."</em></p>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================================================================ -->
+<!-- CHAPTER 2 -->
+<!-- ================================================================ -->
+<h1>Chapter 2 &mdash; The Living Web: Native Stingless Bees of Mesoamerica</h1>
+
+<h3>2.1 What Are Stingless Bees?</h3>
+<p>Stingless bees (Tribe <strong>Meliponini</strong>, Family Apidae) are social bees native to the tropics and subtropics. There are approximately <strong>500 species</strong> worldwide in <strong>52 genera</strong>. Unlike the European honeybee (<em>Apis mellifera</em>), they have a vestigial stinger and cannot sting humans. They are an ancient group &mdash; fossil evidence suggests they emerged <strong>70&ndash;90 million years ago</strong>, long before <em>Apis mellifera</em> evolved (Quezada-Eu&aacute;n, 2018).</p>
+
+<p>In Mesoamerica alone, <strong>107 species</strong> are known. Mexico has 46 identified species (14 endemic), and Guatemala has <strong>33 documented species</strong>, at least 13 of which are managed artisanally by indigenous communities (Aldasoro Maya et al., 2021; Yurrita &amp; V&aacute;squez, 2013).</p>
+
+<div class="key-concept">
+<p>Their stinger is vestigial &mdash; too small to penetrate skin. Some species defend nests by biting or secreting sticky resins, but they pose no danger to humans. This gentle nature is one reason Maya peoples consider them sacred.</p>
+</div>
+
+<div class="did-you-know">
+<p>Different species have very different nesting needs. Some, like <em>M. yucatanica</em>, only nest in large living trees found in pristine forests. Others, like <em>N. perilampoides</em> and <em>Fr. nigra</em>, are more flexible and can nest even in buildings or highly disturbed areas. This means that deforestation doesn't affect all species equally &mdash; specialists suffer most.</p>
+</div>
+
+<h3>2.2 Key Species in Guatemala</h3>
+<p>Fill in the <strong>Maya or local name</strong> for each species as you learn them during the workshop:</p>
+
+<table>
+  <tr><th>Maya / Local Name</th><th>Scientific Name</th><th>Notes</th></tr>
+  <tr><td><span class="blank">                    </span></td><td><em>Melipona beecheii</em></td><td>"Lady of Honey." Most culturally important species; highest honey yield among stingless bees.</td></tr>
+  <tr><td><span class="blank">                    </span></td><td><em>Geotrigona acapulconis</em></td><td>Ground-nesting species; found in eastern Guatemala dry forests.</td></tr>
+  <tr><td><span class="blank">                    </span></td><td><em>Scaptotrigona mexicana</em></td><td>Defensive biters. Important pollinators of native plants.</td></tr>
+  <tr><td><span class="blank">                    </span></td><td><em>Trigona nig&eacute;rrima</em></td><td>Dry forest ecosystems of eastern Guatemala.</td></tr>
+  <tr><td><span class="blank">                    </span></td><td><em>Melipona yucatanica</em></td><td>Sympatric with <em>M. beecheii</em>; recognized by Maya as a distinct species.</td></tr>
+  <tr><td><span class="blank">                    </span></td><td><em>Scaptotrigona pectoralis</em></td><td>Common in Campeche; honey used medicinally.</td></tr>
+  <tr><td><span class="blank">                    </span></td><td><em>Nannotrigona perilampoides</em></td><td>Efficient crop pollinator (studied with habanero pepper).</td></tr>
+</table>
+<p style="font-size:9pt; color:#888;">Sources: Yurrita &amp; V&aacute;squez, 2013; Aldasoro Maya et al., 2021; Romero Rivero et al., 2020.</p>
+
+<h3>2.3 Why Native Bees Matter</h3>
+<p>Stingless bees are highly efficient pollinators of native plants and crops. Unlike <em>Apis mellifera</em>, which has less selective foraging habits and can cause <strong>geitonogamy</strong> (self-pollination between flowers on the same plant) in native forests &mdash; thereby altering future seed proportions &mdash; stingless bees are more selective and better at cross-pollinating woody species. This ensures <strong>genetic diversity</strong> in the forest (Uchin Mass, <em>Manejo Tradicional</em>).</p>
+
+<p>In Mexico, an estimated 85% of plants whose fruit and seed are used by humans depend on animal pollination. Of all animal pollinators in tropical areas, bees are the most abundant and diverse, contributing to the reproduction of 50&ndash;70% of neotropical plants (Bawa, 1990; Quezada-Eu&aacute;n, 2018).</p>
+
+<div class="section-box green">
+<h3>The Pollination&ndash;Reforestation Feedback Loop</h3>
+<p>Trees provide bees with <strong>food</strong> (nectar, pollen) and <strong>nesting sites</strong> (trunk cavities). Bees pollinate trees, ensuring seed production for future generations. When we plant native trees, we build pollinator habitat. When pollinators thrive, forests regenerate faster. Understanding this feedback loop is the foundation of your reforestation work.</p>
+</div>
+
+<div class="exercise">
+  <div class="exercise-header"><span class="icon">&#x1F4DD;</span> Exercise 2A: Feedback Loop Diagram <span class="exercise-type">Complete</span></div>
+  <p>In the space below, draw a circular diagram showing the <strong>pollination&ndash;reforestation feedback loop</strong>. Include at least four steps and label each with arrows. Use the terms: nectar, pollen, nesting sites, seed production, forest regeneration, pollinator habitat.</p>
+  <div class="diagram-box">
+    <p>[Draw your feedback loop diagram here]</p>
+  </div>
+</div>
+
+<div class="exercise">
+  <div class="exercise-header"><span class="icon">&#x1F50D;</span> Exercise 2B: "Bee Detective" &mdash; Observation Notes <span class="exercise-type">Observation</span></div>
+  <p>Using magnifying glasses and images provided, identify <strong>3 differences</strong> between stingless bees and the European honeybee (<em>Apis mellifera</em>). Consider: size, color, wing venation, leg structures, nest entrance.</p>
+  <p><strong>Difference 1:</strong></p>
+  <div class="write-area small" data-label="Observation"></div>
+  <p><strong>Difference 2:</strong></p>
+  <div class="write-area small" data-label="Observation"></div>
+  <p><strong>Difference 3:</strong></p>
+  <div class="write-area small" data-label="Observation"></div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================================================================ -->
+<!-- CHAPTER 3 -->
+<!-- ================================================================ -->
+<h1>Chapter 3 &mdash; Sacred Keepers: Maya Culture &amp; Meliponiculture</h1>
+
+<h3>3.1 A 2,000-Year-Old Practice</h3>
+<p>Meliponiculture is one of the oldest continuous beekeeping traditions on Earth. Archaeological evidence from Belize, the Yucat&aacute;n Peninsula, and northern Guatemala shows it was already established during the Late Postclassic period (roughly 300 BC&ndash;300 AD). Limestone discs used to seal traditional log hives &mdash; called <span class="blank">                    </span> (singular: <span class="blank">                    </span>) &mdash; have been excavated at Maya sites. A ceramic cylinder from Guatemala representing a traditional meliponid nest has been dated to even earlier periods (Aldasoro Maya et al., 2021).</p>
+
+<p>For the Maya, stingless beekeeping had similar importance to the cultivation of maize, a staple food for Mesoamerican civilizations. In Mayan cosmogony, honey is associated with fertility, rendering the bees that produce it guarantors of life (Quezada-Eu&aacute;n, 2018).</p>
+
+<p>The Maya god <span class="blank blank-long">                    </span> was the guardian protector of bees. Ceremonies honored this deity to ensure good weather and abundant blossoms (Uchin Mass, <em>Manejo Tradicional</em>).</p>
+
+<blockquote>
+"Honey is considered one of the great riches of our Maya culture. When I was sick, I remember my parents gave me Melipona honey. These bees are very special to those of us who live in this region &mdash; they hold the soul of our forests, they carry the teachings of our Maya culture."
+<cite>&mdash; Avia Sarita Uchin Mass, meliponicultor, Ich-ek, Hopelch&eacute;n, Campeche</cite>
+</blockquote>
+
+<h3>3.2 The Traditional Log Hive</h3>
+<p>The <span class="blank">                    </span> is a hollowed-out log used as a beehive, typically between 50 and 60 cm long, with a diameter of about 30 cm and walls of 4 cm in width. Both ends are sealed with circular wooden or stone caps, plastered with <span class="blank">                    </span> (a mud mixture). A small hole in the middle serves as the entrance &mdash; called the <span class="blank">                    </span> &mdash; guarded by a sentinel bee. Some of these log hives carry carved glyphs from the Madrid Codex depicting Maya beekeeping (Uchin Mass, <em>Manejo Tradicional</em>; Quezada-Eu&aacute;n, 2018).</p>
+
+<p>The traditional meliponary &mdash; called <span class="blank blank-long">                    </span> in Maya language &mdash; follows a remarkably consistent pattern across the Yucat&aacute;n Peninsula. The log hives are stacked on an A-frame under a thatched roof structure, with their main axis oriented from east to west. They are kept in the house lot, called the <em>solar</em> (Quezada-Eu&aacute;n, 2018).</p>
+
+<div class="exercise">
+  <div class="exercise-header"><span class="icon">&#x1F3A8;</span> Exercise 3A: Diagram the Traditional Log Hive <span class="exercise-type">Label</span></div>
+  <p>In the space below, sketch a traditional log hive and label the following parts: the hollowed-out log, the sealed end caps, the mud plaster, the entrance hole, and the sentinel bee. Add the Maya names you've learned.</p>
+  <div class="diagram-box" style="min-height:250px;">
+    <p>[Draw and label the traditional log hive here]</p>
+  </div>
+</div>
+
+<h3>3.3 Ceremonies &amp; Spiritual Practices</h3>
+<p>Maya families perform the ceremony of <span class="blank blank-long">                    </span> ("the food of the bees") and <span class="blank blank-long">                    </span> to create ideal conditions for honey production. These rituals are led by a <span class="blank">                    </span> (Maya priest), and involve offerings of <span class="blank">                    </span> &mdash; a corn drink sweetened with Melipona honey &mdash; along with prayers in the Maya language.</p>
+
+<blockquote>
+"At harvest time, the first honey extracted is touched with a finger and sprinkled at the four cardinal points of the Najil Kaab, thanking the god for the abundance of honey and good harvests."
+<cite>&mdash; Avia Sarita Huchin, in <em>Manejo Tradicional de la Abeja de los Pueblos Mayas</em></cite>
+</blockquote>
+
+<p>The honey of <em>M. beecheii</em> is also a basic ingredient for preparing a ceremonial drink called <span class="blank">                    </span>, a brew made with stingless bee honey mixed with the bark of a local tree (<em>Lonchocarpus longistylus</em>). This drink was only consumed during rituals by priests.</p>
+
+<div class="did-you-know">
+<p>In the Mayan manuscripts known as the <em>Chilam Balam of Chumayel</em>, the four cardinal points are each associated with a bee of a different color: the great <strong>red</strong> bee belongs to the East, the great <strong>white</strong> bee to the North, the great <strong>black</strong> bee to the West, and the great <strong>yellow</strong> bee to the South. These bees are associated with sacred winds and protectors of the earth known as the <em>Bacabes</em>.</p>
+</div>
+
+<h3>3.4 Medicinal &amp; Daily Uses</h3>
+<p>Melipona honey treats stomach aches, respiratory illnesses, and eye problems. Midwives use it in postpartum care and to heal newborns. The wax makes candles for Day of the Dead, marimba mallets (improving the instrument's sound), and natural cosmetics (Uchin Mass; Aldasoro Maya et al., 2021).</p>
+
+<p>The honey is considered "warm" in the Maya system of belief &mdash; like other vital fluids, it is a carrier of life and fertility. The honey is obtained from the earth through the flowers by the sacred bee and is seen as an earth fluid, deeply associated with women's fertility (Quezada-Eu&aacute;n, 2018).</p>
+
+<div class="section-box earth">
+<h3>Biocultural Heritage</h3>
+<p><strong>Biocultural diversity</strong> &mdash; a term coined by Bernard Q. Nietschmann in 1992 &mdash; recognizes that biological and cultural diversity coexist geographically. Mesoamerica is one of the world's richest biocultural regions, and the Maya-bee relationship is a prime example: integrating natural cycles, ecology, biology, spirituality, and traditional knowledge into a living system (Aldasoro Maya et al., 2021).</p>
+</div>
+
+<div class="exercise">
+  <div class="exercise-header"><span class="icon">&#x1F4DD;</span> Exercise 3B: Maya-Bee Connections <span class="exercise-type">Complete</span></div>
+  <p>List at least <strong>5 ways</strong> in which stingless bees are woven into Maya life, based on what you have read and heard. Think beyond honey &mdash; consider spiritual, medicinal, economic, and cultural roles.</p>
+  <ol>
+    <li><div class="write-area small" data-label="Connection 1"></div></li>
+    <li><div class="write-area small" data-label="Connection 2"></div></li>
+    <li><div class="write-area small" data-label="Connection 3"></div></li>
+    <li><div class="write-area small" data-label="Connection 4"></div></li>
+    <li><div class="write-area small" data-label="Connection 5"></div></li>
+  </ol>
+</div>
+
+<div class="reflection">
+  <div class="reflection-header"><span class="icon">&#x1F3AD;</span> Reflection: "The Honey Council" &mdash; Perspectives on Conservation</div>
+  <p>Imagine you are assigned one of these roles: (A) Maya elder meliponicultor, (B) Conservation biologist, (C) Ecotourism developer, (D) International volunteer.</p>
+  <p><strong>Your role:</strong> <span class="blank blank-long">                    </span></p>
+  <p><strong>Discussion question:</strong> <em>"How should we ensure stingless beekeeping survives the next 100 years?"</em></p>
+  <p>From your character's perspective, write your main proposal:</p>
+  <div class="write-area" data-label="Your proposal"></div>
+  <p><strong>After group discussion:</strong> Which perspective was hardest to take on? What does this tell us about approaching conservation as outsiders?</p>
+  <div class="write-area" data-label="Reflection"></div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================================================================ -->
+<!-- CHAPTER 4 -->
+<!-- ================================================================ -->
+<h1>Chapter 4 &mdash; Soil is Life: Conservation &amp; Permaculture Principles</h1>
+
+<h3>4.1 Why Soil Matters for Bees &amp; Forests</h3>
+<p>Healthy soil is the foundation of every ecosystem. Around Lake Atitl&aacute;n, volcanic soils are mineral-rich but vulnerable to erosion on steep slopes. When soil erodes, native plants disappear; when plants disappear, pollinators lose food and nesting resources. Some stingless bee species, like <em>Trigona fulviventris</em>, nest directly in soil and need well-drained, open ground (Romero Rivero et al., 2020).</p>
+
+<h3>4.2 Permaculture Principles for Reforestation</h3>
+<p>Read each permaculture principle carefully. In the space provided, write how you would apply it to the reforestation site.</p>
+
+<div class="section-box green">
+<p><strong>Principle 1 &mdash; Observe &amp; Interact:</strong> Before planting, observe the site. Where does water flow? Where is soil deepest? Which plants already thrive? This is what Maya meliponicultors do when positioning their meliponarios.</p>
+</div>
+<div class="write-area small" data-label="How would you apply this principle?"></div>
+
+<div class="section-box green">
+<p><strong>Principle 2 &mdash; Stack Functions:</strong> Every tree should serve multiple roles &mdash; shade (microclimate), food for bees (nectar/pollen), nesting sites (trunk cavities), soil stabilization (roots), and potentially food for humans (fruit).</p>
+</div>
+<div class="write-area small" data-label="How would you apply this principle?"></div>
+
+<div class="section-box green">
+<p><strong>Principle 3 &mdash; Use Edges &amp; Value the Marginal:</strong> The zone where forest meets open land is richest in biodiversity. Prioritize edge zones &mdash; where bees forage most and regeneration begins.</p>
+</div>
+<div class="write-area small" data-label="How would you apply this principle?"></div>
+
+<div class="section-box green">
+<p><strong>Principle 4 &mdash; Use Renewable Resources:</strong> Native seeds, locally sourced compost, and traditional knowledge are all renewable. The Maya <span class="blank">                    </span> system &mdash; integrating corn, beans, squash, and forest management &mdash; is a model of regenerative agriculture.</p>
+</div>
+<div class="write-area small" data-label="How would you apply this principle?"></div>
+
+<h3>4.3 Soil Conservation Techniques for Fieldwork</h3>
+<p>Study the table below. You will practice some of these techniques during the field session.</p>
+
+<table>
+  <tr><th>Technique</th><th>Description</th><th>When to Use</th></tr>
+  <tr><td>Contour Planting</td><td>Plant along contour lines to slow water runoff.</td><td>Slopes around Lake Atitl&aacute;n</td></tr>
+  <tr><td>Mulching</td><td>Cover soil with organic matter to retain moisture and prevent erosion.</td><td>Every planting site</td></tr>
+  <tr><td>Swales</td><td>Shallow channels along contours to capture rainwater.</td><td>Dry or sloped areas</td></tr>
+  <tr><td>Nurse Plants</td><td>Fast-growing species planted alongside slower natives for shade and wind protection.</td><td>Open, exposed sites</td></tr>
+  <tr><td>No Bare Soil</td><td>Keep ground covered with groundcovers or mulch at all times.</td><td>Everywhere</td></tr>
+</table>
+
+<div class="exercise">
+  <div class="exercise-header"><span class="icon">&#x270B;</span> Exercise 4A: "Know Your Soil" &mdash; Sensory Observations <span class="exercise-type">Hands-on</span></div>
+  <p>You will handle 3 soil samples: sandy, clay-rich, and humus-rich volcanic. Record your observations:</p>
+  <table>
+    <tr><th style="width:25%;">Soil Type</th><th>Feel / Texture</th><th>Smell</th><th>Best for&hellip;</th></tr>
+    <tr><td><strong>Sandy</strong></td><td style="min-height:40px;">&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td><strong>Clay-rich</strong></td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td><strong>Humus-rich volcanic</strong></td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+  </table>
+  <p style="margin-top:8px;"><strong>Discussion questions:</strong> Which supports tree roots best? Which retains the most water? Which would a ground-nesting bee prefer?</p>
+  <div class="write-area small" data-label="Your answers"></div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================================================================ -->
+<!-- CHAPTER 5 -->
+<!-- ================================================================ -->
+<h1>Chapter 5 &mdash; Reforestation for Pollinators: Why &amp; How</h1>
+
+<h3>5.1 The Tree&ndash;Bee Connection</h3>
+<p>Trees are essential to stingless bees in three ways: <strong>food</strong> (nectar and pollen), <strong>nesting sites</strong> (trunk cavities), and <strong>building materials</strong> (resins for nest construction). When forests are cleared, all three vanish simultaneously (Romero Rivero et al., 2020; Santos, 2006).</p>
+
+<p>Research in Campeche identified over <strong>200 plant species</strong> growing adjacent to stingless bee nests, demonstrating the tight link between tree diversity and bee survival. In the Yucat&aacute;n, surveys of deforested areas found that large Melipona species had disappeared entirely, while only small, generalist species like <em>Fr. nigra</em> and <em>N. perilampoides</em> remained (Quezada-Eu&aacute;n, 2018).</p>
+
+<div class="key-concept">
+<p>Habitat conservation increases both food availability and nesting opportunities. The highest diversity of stingless bee colonies has consistently been found in preserved forests. When we plant native trees, we are rebuilding exactly what these bees need to survive.</p>
+</div>
+
+<h3>5.2 Priority Tree Families for Pollinator Support</h3>
+<table>
+  <tr><th>Family</th><th>Example Species</th><th>Resource Provided</th></tr>
+  <tr><td>Fabaceae</td><td><em>Piscidia piscipula, Lysiloma latisiliquum, Pithecellobium dulce</em></td><td>Nectar &amp; pollen; nitrogen fixation</td></tr>
+  <tr><td>Burseraceae</td><td><em>Bursera simaruba</em> (Chak&aacute;)</td><td>Nectar, pollen &amp; resins</td></tr>
+  <tr><td>Myrtaceae</td><td><em>Psidium guajava, Eugenia</em> spp.</td><td>Nectar &amp; pollen</td></tr>
+  <tr><td>Boraginaceae</td><td><em>Cordia dodecandra</em></td><td>Nectar &amp; pollen</td></tr>
+  <tr><td>Malvaceae</td><td><em>Guazuma ulmifolia, Ceiba pentandra</em></td><td>Nectar; Pollen</td></tr>
+  <tr><td>Sapotaceae</td><td><em>Manilkara zapota</em> (Zapote)</td><td>Nectar; trunk-nesting site</td></tr>
+</table>
+<p style="font-size:9pt; color:#888;">Source: Uchin Mass; Romero Rivero et al., 2020; Quezada-Eu&aacute;n, 2018.</p>
+
+<h3>5.3 Threats to Native Bees</h3>
+<p>Based on what you hear during the workshop, fill in the <strong>5 main threats</strong> to native stingless bees:</p>
+<ol>
+  <li><span class="blank blank-long">                    </span> &mdash; the primary threat.</li>
+  <li><span class="blank blank-long">                    </span>, including monocultures.</li>
+  <li><span class="blank blank-long">                    </span> &mdash; pesticides and herbicides toxic to bees.</li>
+  <li><span class="blank blank-long">                    </span> &mdash; temperature is the key limiting variable for species distribution.</li>
+  <li><span class="blank blank-long">                    </span> &mdash; extraction of nests from forests.</li>
+</ol>
+
+<div class="section-box">
+<h3>Conservation Proposals</h3>
+<p>Researchers and Maya communities have proposed key actions: habitat conservation and reduced deforestation; agroecological production; reduction of agrochemicals; climate change adaptation; promotion of beekeeping as a biocultural legacy (not purely commercial); prohibition of wild colony poaching; and recognition of indigenous knowledge (Aldasoro Maya et al., 2021).</p>
+</div>
+
+<div class="exercise">
+  <div class="exercise-header"><span class="icon">&#x1F5FA;</span> Exercise 5A: "Design a Pollinator Corridor" <span class="exercise-type">Group</span></div>
+  <p>With your group, design a "pollinator corridor" &mdash; a connected strip of native trees linking fragmented forest patches. Your design must include:</p>
+  <ul class="check-list">
+    <li>At least 3 tree species from different families (use the table above)</li>
+    <li>A water source</li>
+    <li>Edge plantings</li>
+    <li>A potential nesting zone for stingless bees</li>
+  </ul>
+  <p>Sketch your corridor design in the space below. Label all elements.</p>
+  <div class="diagram-box" style="min-height:280px;">
+    <p>[Draw your pollinator corridor here]</p>
+  </div>
+  <p><strong>Tree species chosen and why:</strong></p>
+  <div class="write-area" data-label="Species rationale"></div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ================================================================ -->
+<!-- CHAPTER 6 -->
+<!-- ================================================================ -->
+<h1>Chapter 6 &mdash; Reflection &amp; Field Notes</h1>
+
+<h3>6.1 Field Practice Stations</h3>
+<p>Use this section to take notes during the hands-on field stations.</p>
+
+<div class="exercise">
+  <div class="exercise-header"><span class="icon">&#x1F331;</span> Station A: "Planting with Purpose"</div>
+  <p>Record the proper planting steps as demonstrated:</p>
+  <div class="write-lines"></div>
+  <p><strong>Reflection prompt:</strong> <em>"Imagine the tree you planted in 20 years. What bee might nest in it? What else might it support?"</em></p>
+  <div class="write-area small" data-label="Your reflection"></div>
+</div>
+
+<div class="exercise">
+  <div class="exercise-header"><span class="icon">&#x1F443;</span> Station B: "The Blindfold Walk" &mdash; Sensory Ecology</div>
+  <p>After walking blindfolded through the garden or forest, record what you experienced through your senses:</p>
+  <table>
+    <tr><th>Sense</th><th>What did you notice?</th></tr>
+    <tr><td><strong>Touch</strong></td><td style="min-height:30px;">&nbsp;</td></tr>
+    <tr><td><strong>Smell</strong></td><td>&nbsp;</td></tr>
+    <tr><td><strong>Sound</strong></td><td>&nbsp;</td></tr>
+    <tr><td><strong>Temperature / Air</strong></td><td>&nbsp;</td></tr>
+  </table>
+  <p><strong>Debrief question:</strong> <em>"Bees navigate through scent, vibration, and sun position. What did you notice that you normally miss?"</em></p>
+  <div class="write-area small" data-label="Your reflection"></div>
+</div>
+
+<div class="exercise">
+  <div class="exercise-header"><span class="icon">&#x1F3D7;</span> Station C: "Build a Soil Terrace"</div>
+  <p>Record the steps for building a check dam, and explain how it supports the ecosystem:</p>
+  <div class="write-lines"></div>
+</div>
+
+<h3>6.2 Closing Reflection</h3>
+
+<blockquote>
+"When we destroy our forests, we do not only destroy what identifies us as Maya peoples &mdash; we destroy life itself. The Melipona bees have been disappearing, and that is why in our family we have conserved them for 20 years. We have asked ourselves: what will happen when the Melipona bees no longer exist? All we will have is desert."
+<cite>&mdash; Avia Sarita Uchin Mass, <em>Manejo Tradicional de la Abeja de los Pueblos Mayas</em></cite>
+</blockquote>
+
+<div class="reflection">
+  <div class="reflection-header"><span class="icon">&#x1F331;</span> Final Reflection</div>
+  <p><strong>1.</strong> One thing I learned today that changed how I think about reforestation:</p>
+  <div class="write-area" data-label="Reflection"></div>
+  <p><strong>2.</strong> One commitment I make for the fieldwork days ahead:</p>
+  <div class="write-area" data-label="Commitment"></div>
+  <p><strong>3.</strong> A question I still have and want to explore:</p>
+  <div class="write-area" data-label="Question"></div>
+</div>
+
+<div class="section-box earth">
+<h3>Orientation Reminders for Fieldwork Days</h3>
+<ul>
+  <li><strong>Respect:</strong> Follow the lead of local community members. They are the experts.</li>
+  <li><strong>Observation:</strong> Before planting, look at the site through the eyes of a bee.</li>
+  <li><strong>Care:</strong> Every seedling is a living being. Handle them gently.</li>
+  <li><strong>Connection:</strong> You are planting not just trees, but futures &mdash; for bees, birds, soil, community, and climate.</li>
+</ul>
+</div>
+
+<p style="text-align:center; margin-top:20px; font-style:italic; color:#4a7c23;"><em>"To care for the bees is to care for nature. To care for nature is to care for ourselves. Today you carry seeds in your hands. Tomorrow, those seeds will carry the wings of bees across this landscape."</em></p>
+
+<div class="page-break"></div>
+
+<!-- ================================================================ -->
+<!-- VOCABULARY TRACKER -->
+<!-- ================================================================ -->
+<h1>Vocabulary Tracker &mdash; Maya &amp; Ecological Terms</h1>
+<p>Use this section to compile all the Maya language terms and key ecological vocabulary you learned during the workshop. Write the term and its meaning as you discover them.</p>
+
+<h3>Maya Language Terms</h3>
+<div class="vocab-entry"><span class="vocab-num">1.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">2.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">3.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">4.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">5.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">6.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">7.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">8.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">9.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">10.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">11.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">12.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">13.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">14.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">15.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+
+<h3>Ecological &amp; Scientific Terms</h3>
+<div class="vocab-entry"><span class="vocab-num">1.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">2.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">3.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">4.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">5.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">6.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">7.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">8.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">9.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+<div class="vocab-entry"><span class="vocab-num">10.</span> <span class="vocab-term">&nbsp;</span> <span class="vocab-def">&nbsp;</span></div>
+
+<div class="page-break"></div>
+
+<!-- ================================================================ -->
+<!-- EXTRA FIELD NOTES -->
+<!-- ================================================================ -->
+<h1>Field Notes</h1>
+<p>Use these pages for observations, sketches, species sightings, or anything else during your fieldwork days.</p>
+
+<div class="write-lines large"></div>
+<div class="write-lines large"></div>
+<div class="write-lines large"></div>
+
+<div class="page-break"></div>
+
+<!-- ================================================================ -->
+<!-- REFERENCES -->
+<!-- ================================================================ -->
+<h1>References &amp; Further Reading</h1>
+
+<h3>Primary Sources</h3>
+<p class="ref">Aldasoro Maya, M., Luna Delgado, Y. G., &amp; Enr&iacute;quez Cott&oacute;n, M. E. (2021). Abejas sin aguij&oacute;n y legado biocultural en Mesoam&eacute;rica. <em>Ecofronteras</em>, 25(73), 6&ndash;9.</p>
+<p class="ref">Escobedo Kenefic, N., L&oacute;pez L&oacute;pez, J. E., Enr&iacute;quez, E., et al. (2017). <em>Distribuci&oacute;n Potencial de las Abejas Nativas sin Aguij&oacute;n de Guatemala ante Posibles Escenarios de Cambio Clim&aacute;tico</em>. USAC, IIQB.</p>
+<p class="ref">Quezada-Eu&aacute;n, J. J. G. (2018). <em>Stingless Bees of Mexico: The Biology, Management and Conservation of an Ancient Heritage</em>. Springer.</p>
+<p class="ref">Romero Rivero, L. J., Pat Fern&aacute;ndez, L. A., Hern&aacute;ndez Bahena, P., &amp; Ortiz Col&iacute;n, P. N. (2020). <em>Gu&iacute;a de Identificaci&oacute;n de Abejas sin Aguij&oacute;n en la Ciudad de San Francisco de Campeche</em>. ECOSUR.</p>
+<p class="ref">Uchin Mass, A. S. (n.d.). <em>Manejo Tradicional de la Abeja de los Pueblos Mayas (Melipona beecheii)</em>. Ka' Kuxtal Much Meyaj A.C. / TNC M&eacute;xico / RITER.</p>
+
+<h3>Additional References</h3>
+<p class="ref">Ayala, R., Gonz&aacute;lez, V., &amp; Engel, M. (2013). Mexican Stingless Bees: Diversity, Distribution, and Indigenous Knowledge. In <em>Pot-Honey</em> (pp. 135&ndash;152). Springer.</p>
+<p class="ref">Bawa, K. S. (1990). Plant&ndash;pollinator interactions in tropical rain forests. <em>Annual Review of Ecology and Systematics</em>, 21, 399&ndash;422.</p>
+<p class="ref">Goulson, D., et al. (2015). Bee declines driven by combined stress from parasites, pesticides and lack of flowers. <em>Science</em>, 347(6229).</p>
+<p class="ref">Michener, C. D. (2013). The Meliponini. In <em>Pot-Honey</em> (pp. 3&ndash;17). Springer.</p>
+<p class="ref">Santos, A. (2006). <em>Distribuci&oacute;n espacial de los sitios de anidaci&oacute;n de abejas eusociales en Sudzal, Yucat&aacute;n</em>. Master's thesis, UADY.</p>
+<p class="ref">Yurrita, C., &amp; V&aacute;squez, M. (2013). Taxonomy and distribution of stingless bees in Guatemala. In <em>Pot-Honey</em> (pp. 100&ndash;111). Springer.</p>
+
+<div class="footer">
+  <p><strong>Roots &amp; Wings &mdash; Student Workbook</strong></p>
+  <p>Elaborated by Christian Chac&oacute;n for <strong>Abejas Mayas</strong></p>
+  <p>San Juan La Laguna, Solol&aacute;, Guatemala</p>
+  <p style="margin-top:5px; font-size:8pt;">Based on research from ECOSUR, USAC, and Maya communities</p>
+</div>
+
+</body>
+</html>
